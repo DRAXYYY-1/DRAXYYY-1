@@ -40,6 +40,7 @@ portfolio: "https://DRAXYYY-1.github.io"
 
 | Project | Type | What it actually does | Links |
 | :--- | :--- | :--- | :--- |
+| **ReconDiff** | `TOOL` | Zero-dependency Python + local web dashboard for authorized attack-surface diffing, scheduled watch monitors, subdomain probing & Markdown/JSON export | [Repo](https://github.com/DRAXYYY-1/recondiff) |
 | **PhishLens AI Analyzer** | `TOOL` | Web tool using Gemini to analyze suspicious emails, highlight phishing signs, and draft a starting CERT report email | [Repo](https://github.com/DRAXYYY-1/PHISHLENS-PUBLIC) · [Live App](https://phishlens-ai.hatchable.site) |
 | **Quantum-Shield** | `PROTOTYPE` | Learning prototype in Python for chunked file storage over mTLS workers using library crypto primitives (not for production) | [Repo](https://github.com/DRAXYYY-1/quantum-shield) |
 
