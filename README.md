@@ -1,5 +1,5 @@
-<!-- Hacker / Terminal GitHub Profile README for Arav VS (DRAXYYY-1) -->
-<!-- Replace YOUR_LINKEDIN when ready -->
+<!--  Arav VS (DRAXYYY-1) -->
+<!--  -->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=00FF88&background=040705&center=true&vCenter=true&width=760&height=70&lines=DRAXYYY-1%40sec-ops%3A~%24+whoami;Arav+VS+%7C+Pentester+%26+Red+Teamer;I+Break+Things+%26+Build+Security+Tools" alt="Typing SVG" />
