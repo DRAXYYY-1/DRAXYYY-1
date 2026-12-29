@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://DRAXYYY-1.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-TERMINAL_SITE-00ff88?style=for-the-badge&logo=gnubash&logoColor=000000" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/arav-vs/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://phishlens-ai.hatchable.site"><img src="https://img.shields.io/badge/PHISHLENS_AI-LIVE_APP-38F2C8?style=for-the-badge&logo=googlegemini&logoColor=000000" alt="PhishLens AI"/></a>
 </p>
 
@@ -56,5 +56,5 @@ portfolio: "https://DRAXYYY-1.github.io"
 ---
 
 <p align="center">
-  <code>&gt;</code>Ethical testing &amp; learning in public. Find me on <a href="https://linkedin.com/in/YOUR_LINKEDIN"><b>LinkedIn</b></a> or check out my <a href="https://DRAXYYY-1.github.io"><b>portfolio</b></a>.
+  <code>&gt;</code>Ethical testing &amp; learning in public. Find me on <a href="https://www.linkedin.com/in/arav-vs/"><b>LinkedIn</b></a> or check out my <a href="https://DRAXYYY-1.github.io"><b>portfolio</b></a>.
 </p>
