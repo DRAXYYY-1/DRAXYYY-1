@@ -1,9 +1,8 @@
 <!--  Arav VS (DRAXYYY-1) -->
 <!--  -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=00FF88&background=040705&center=true&vCenter=true&width=760&height=70&lines=DRAXYYY-1%40sec-ops%3A~%24+whoami;Arav+VS+%7C+Pentester+%26+Red+Teamer;I+Break+Things+%26+Build+Security+Tools" alt="Typing SVG" />
-</p>
+<h1 align="center">Arav VS | DRAXYYY-1</h1>
+<p align="center"><code>security research · pentesting · building practical tools</code></p>
 
 <p align="center">
   <a href="https://DRAXYYY-1.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-TERMINAL_SITE-00ff88?style=for-the-badge&logo=gnubash&logoColor=000000" alt="Portfolio"/></a>
@@ -25,7 +24,13 @@ exploring: ["Crypto basics", "AI-assisted security tooling"]
 portfolio: "https://DRAXYYY-1.github.io"
 ```
 
-### `// 01. TOOLKIT`
+I build security tools and explore web application security, red teaming and AI-assisted analysis through authorized testing and hands-on labs.
+
+### `// 01. FLAGSHIP PROJECT`
+
+**[ReconDiff](https://github.com/DRAXYYY-1/recondiff)** — Python-based attack-surface change monitoring with a local dashboard, scheduled watches and Markdown/JSON reports. Designed for authorized targets.
+
+### `// 02. TOOLKIT`
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
@@ -35,23 +40,20 @@ portfolio: "https://DRAXYYY-1.github.io"
   <img src="https://img.shields.io/badge/OpenSSL-721412?style=flat-square&logo=openssl&logoColor=white" alt="OpenSSL"/>
 </p>
 
-### `// 02. PUBLIC PROJECTS`
+### `// 03. PUBLIC PROJECTS`
 
 | Project | Type | What it actually does | Links |
 | :--- | :--- | :--- | :--- |
 | **ReconDiff** | `TOOL` | Zero-dependency Python + local web dashboard for authorized attack-surface diffing, scheduled watch monitors, subdomain probing & Markdown/JSON export | [Repo](https://github.com/DRAXYYY-1/recondiff) |
 | **PhishLens AI Analyzer** | `TOOL` | Web tool using Gemini to analyze suspicious emails, highlight phishing signs, and draft a starting CERT report email | [Repo](https://github.com/DRAXYYY-1/PHISHLENS-PUBLIC) · [Live App](https://phishlens-ai.hatchable.site) |
 | **Quantum-Shield** | `PROTOTYPE` | Learning prototype in Python for chunked file storage over mTLS workers using library crypto primitives (not for production) | [Repo](https://github.com/DRAXYYY-1/quantum-shield) |
-|**Threat-Pluse** | `PROTOTYPE` | A global cyber threat & vulnerability intelligence dashboard| [REPO](https://github.com/DRAXYYY-1/threatpulse) |
+| **ThreatPulse** | `PROTOTYPE` | A global cyber threat & vulnerability intelligence dashboard| [REPO](https://github.com/DRAXYYY-1/threatpulse) |
 
 
 
-### `// 03. GITHUB STATS`
+### `// 04. DEVELOPMENT ACTIVITY`
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DRAXYYY-1&show_icons=true&theme=matrix&bg_color=040705&title_color=00FF88&icon_color=38F2C8&text_color=E6F5EC&border_color=00FF8833" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DRAXYYY-1&layout=compact&theme=matrix&bg_color=040705&title_color=00FF88&text_color=E6F5EC&border_color=00FF8833" alt="Top Languages" />
-</p>
+[Explore my repositories](https://github.com/DRAXYYY-1?tab=repositories) and the contribution history on this profile.
 
 ---
 
