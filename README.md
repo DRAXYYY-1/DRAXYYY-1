@@ -53,7 +53,12 @@ I build security tools and explore web application security, red teaming and AI-
 
 ### `// 04. DEVELOPMENT ACTIVITY`
 
-[Explore my repositories](https://github.com/DRAXYYY-1?tab=repositories) and the contribution history on this profile.
+Explore my cybersecurity repositories:
+
+- [ReconDiff](https://github.com/DRAXYYY-1/recondiff)
+- [PhishLens AI Analyzer](https://github.com/DRAXYYY-1/PHISHLENS-PUBLIC)
+- [Quantum-Shield](https://github.com/DRAXYYY-1/quantum-shield)
+- [ThreatPulse](https://github.com/DRAXYYY-1/threatpulse)
 
 ---
 
